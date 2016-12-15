@@ -1,7 +1,7 @@
 ## **Welcome to the wiki for the (hopefully) one and only CahBot!**
 ### This is the CahBot wiki, if you need to look up something, or have an easily answerable question, you can look here.
 -----
-So here's the current version & stuff: Version 0.7.0 (Since, we have 70 commits here, figured that'd be the version number)
+So here's the current version & stuff: Version 0.7.3 (Since, we have 73 commits here, figured that'd be the version number)
 
 **What's New?:**
 
